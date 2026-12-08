@@ -1,0 +1,573 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Chanderkant Jiju ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090d19;
+  color: white;
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+.gold {
+  color: #e8c77e;
+}
+
+button {
+  cursor: pointer;
+  font-family: Georgia, serif;
+}
+
+/* UNLOCK SCREEN */
+
+#unlock {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background:
+    radial-gradient(circle at center, #26344d, #090d19 75%);
+  transition: opacity 1s ease;
+}
+
+.sparkle {
+  font-size: 65px;
+  margin-bottom: 20px;
+  animation: float 3s infinite ease-in-out;
+}
+
+#unlock h1 {
+  font-size: clamp(36px, 8vw, 65px);
+  color: #e8c77e;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+#unlock p {
+  color: #d4d4d4;
+  line-height: 1.8;
+}
+
+#counter {
+  color: #e8c77e;
+  font-size: 35px;
+  letter-spacing: 5px;
+  margin: 30px;
+}
+
+.main-btn {
+  border: 1px solid #f5dda4;
+  background: linear-gradient(135deg, #f3d997, #a77932);
+  color: #17120a;
+  padding: 18px 32px;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+  box-shadow: 0 0 25px #c39a5060;
+  transition: .3s;
+}
+
+.main-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 35px #e8c77e;
+}
+
+/* BIRTHDAY SCREEN */
+
+#birthday {
+  display: none;
+  animation: appear 1.5s ease;
+}
+
+section {
+  min-height: 100vh;
+  padding: 45px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse at center, #34304b, #111827 55%, #090d19);
+}
+
+.small-text {
+  color: #c6a66a;
+  font-size: 12px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  color: #e8c77e;
+  font-size: clamp(42px, 10vw, 85px);
+  margin: 22px 0;
+  line-height: 1.1;
+  text-shadow: 0 0 30px #bd965255;
+}
+
+.hero p {
+  max-width: 500px;
+  color: #dedde2;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.line {
+  height: 2px;
+  width: 90px;
+  background: #d4b16c;
+  margin: 25px auto;
+}
+
+.big-emoji {
+  font-size: 70px;
+  margin: 20px;
+  animation: float 3s infinite ease-in-out;
+}
+
+.scroll-btn {
+  margin-top: 35px;
+  background: transparent;
+  color: #e8c77e;
+  border: 1px solid #b18a4a;
+  padding: 13px 24px;
+  border-radius: 30px;
+}
+
+/* PERSONAL MESSAGE */
+
+.message-section {
+  background: #111827;
+}
+
+.message-card {
+  max-width: 600px;
+  padding: 35px 25px;
+  border: 1px solid #9b7a45;
+  border-radius: 15px;
+  background: #171f30;
+  box-shadow: 0 15px 50px #0005;
+}
+
+.message-card h2 {
+  color: #e8c77e;
+  font-size: 30px;
+  margin-bottom: 22px;
+}
+
+.message-card p {
+  color: #e2e0dd;
+  font-size: 17px;
+  line-height: 2;
+}
+
+/* MYSTERY BUTTON */
+
+.mystery-section {
+  background:
+    radial-gradient(circle, #252e43, #090d19 75%);
+}
+
+.mystery-section h2 {
+  color: #e8c77e;
+  font-size: 35px;
+  margin: 20px;
+}
+
+.mystery-section p {
+  color: #d6d4d1;
+  line-height: 1.8;
+}
+
+.mystery-btn {
+  background: linear-gradient(135deg, #f3d997, #ad7930);
+  color: #17120a;
+  border: 2px solid #f5dda4;
+  padding: 22px 28px;
+  font-size: 19px;
+  font-weight: bold;
+  border-radius: 10px;
+  margin-top: 30px;
+  box-shadow: 0 0 30px #bd965255;
+  transition: .3s;
+}
+
+.mystery-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 40px #e8c77e;
+}
+
+#greeting {
+  margin-top: 30px;
+  min-height: 70px;
+  color: #e8c77e;
+  font-size: 23px;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+  background: #080b12;
+  padding: 50px 20px;
+  color: #c4a36b;
+}
+
+footer h2 {
+  color: #e8c77e;
+  margin-bottom: 20px;
+}
+
+footer p {
+  line-height: 2;
+}
+
+.credit {
+  margin-top: 35px;
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: #e8c77e;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-13px); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(115vh) rotate(900deg);
+    opacity: 0;
+  }
+}
+
+.falling {
+  position: fixed;
+  top: -70px;
+  z-index: 2000;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@media(max-width:480px) {
+  .message-card { padding: 25px 18px; }
+  .mystery-btn { font-size: 16px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SECRET UNLOCK -->
+
+<div id="unlock">
+
+  <div class="sparkle">✨</div>
+
+  <p class="small-text">A LITTLE SURPRISE AWAITS</p>
+
+  <h1>
+    Something Special<br>
+    Is Waiting For You
+  </h1>
+
+  <p>
+    I made something for you.<br>
+    But first, ten little taps!
+  </p>
+
+  <div id="counter">0 / 10</div>
+
+  <button class="main-btn" onclick="unlockBirthday()">
+    TAP TO UNLOCK ✨
+  </button>
+
+</div>
+
+
+<!-- ACTUAL BIRTHDAY WEBSITE -->
+
+<div id="birthday">
+
+  <!-- MAIN BIRTHDAY REVEAL -->
+
+  <section class="hero">
+
+    <div class="small-text">
+      A SPECIAL DAY FOR A SPECIAL PERSON
+    </div>
+
+    <div class="big-emoji">🎂</div>
+
+    <p class="gold">HAPPY BIRTHDAY</p>
+
+    <h1>
+      CHANDERKANT<br>
+      JIJU!
+    </h1>
+
+    <div class="line"></div>
+
+    <p>
+      Okay, so I made something special
+      just for you.
+
+      Today is your day, and I hope
+      it is as amazing as you are! ❤️
+    </p>
+
+    <button class="scroll-btn"
+      onclick="document.getElementById('messageSection').scrollIntoView({behavior:'smooth'})">
+      KEEP GOING ↓
+    </button>
+
+  </section>
+
+
+  <!-- PERSONAL MESSAGE -->
+
+  <section class="message-section" id="messageSection">
+
+    <div class="message-card">
+
+      <div class="big-emoji">❤️</div>
+
+      <h2>A LITTLE MESSAGE FOR YOU</h2>
+
+      <p>
+        Wishing you a very happy birthday, Jiju!
+
+        May you always have reasons to smile,
+        people who make you happy, and moments
+        worth remembering.
+
+        I hope this year brings you lots of
+        happiness, good health, success and
+        everything you wish for.
+
+        You deserve all the good things in life.
+
+        Have the BEST birthday ever!
+      </p>
+
+      <div class="line"></div>
+
+      <h2>LOTS OF LOVE! ❤️</h2>
+
+    </div>
+
+  </section>
+
+
+  <!-- MYSTERY BUTTON -->
+
+  <section class="mystery-section">
+
+    <div class="small-text">ONE LAST LITTLE THING</div>
+
+    <div class="big-emoji">🤔</div>
+
+    <h2>Try this...</h2>
+
+    <p>
+      I found this button.<br>
+      Honestly, I don't know what happens.
+    </p>
+
+    <button class="mystery-btn" onclick="activateMystery()">
+      i dont know what it does,
+    </button>
+
+    <div id="greeting"></div>
+
+  </section>
+
+
+  <!-- FINAL SCREEN -->
+
+  <footer>
+
+    <div class="big-emoji">🎉</div>
+
+    <h2>HAPPY BIRTHDAY JIJU! ❤️</h2>
+
+    <p>
+      I hope you had a smile on your face
+      while going through this little surprise.
+
+      Wishing you endless happiness,
+      laughter and love.
+
+      Have an amazing year ahead!
+    </p>
+
+    <div class="line"></div>
+
+    <div class="credit">
+      Made by Jay Khatana
+    </div>
+
+  </footer>
+
+</div>
+
+
+<script>
+
+// TEN CLICK SECRET UNLOCK
+
+let taps = 0;
+
+function unlockBirthday() {
+
+  taps++;
+
+  document.getElementById("counter").textContent =
+    taps + " / 10";
+
+  if (taps < 10) {
+    document.querySelector("#unlock button").textContent =
+      "TAP AGAIN ✨";
+  }
+
+  if (taps === 10) {
+
+    document.getElementById("unlock").style.opacity = "0";
+
+    setTimeout(() => {
+
+      document.getElementById("unlock").style.display = "none";
+
+      document.getElementById("birthday").style.display = "block";
+
+      window.scrollTo(0, 0);
+
+      celebrate();
+
+    }, 1000);
+
+  }
+
+}
+
+
+// BIRTHDAY CONFETTI
+
+function celebrate() {
+
+  const items = ["✨", "⭐", "🎉", "🎊", "💛"];
+
+  for (let i = 0; i < 100; i++) {
+
+    setTimeout(() => {
+
+      const element = document.createElement("div");
+
+      element.className = "falling";
+
+      element.textContent =
+        items[Math.floor(Math.random() * items.length)];
+
+      element.style.left = Math.random() * 100 + "vw";
+
+      element.style.animationDuration =
+        (2 + Math.random() * 3) + "s";
+
+      element.style.fontSize =
+        (18 + Math.random() * 20) + "px";
+
+      document.body.appendChild(element);
+
+      setTimeout(() => element.remove(), 5500);
+
+    }, i * 20);
+
+  }
+
+}
+
+
+// MYSTERY BUTTON
+
+let mysteryCount = 0;
+
+function activateMystery() {
+
+  mysteryCount++;
+
+  // Release the gavels
+
+  for (let i = 0; i < 70; i++) {
+
+    setTimeout(() => {
+
+      const element = document.createElement("div");
+
+      element.className = "falling";
+
+      element.textContent = "🔨";
+
+      element.style.left = Math.random() * 100 + "vw";
+
+      element.style.animationDuration =
+        (2 + Math.random() * 3) + "s";
+
+      element.style.fontSize =
+        (25 + Math.random() * 20) + "px";
+
+      document.body.appendChild(element);
+
+      setTimeout(() => element.remove(), 5500);
+
+    }, Math.random() * 1000);
+
+  }
+
+  const messages = [
+    "ORDER! ORDER! IT'S JIJU'S BIRTHDAY! 😂",
+    "WHAT HAVE YOU DONE?! 😭",
+    "ALL RISE FOR THE BIRTHDAY LEGEND! 👑",
+    "I THINK YOU BROKE SOMETHING 😂"
+  ];
+
+  document.getElementById("greeting").textContent =
+    messages[(mysteryCount - 1) % messages.length];
+
+}
+
+</script>
+
+</body>
+</html>
